@@ -19,4 +19,8 @@ DevKots is a specialized software consultancy group offering expert services in 
 * Tailored AI Solutions 
   * Azure AI Suite
   * IBM AI Suite
+
+## Meet the Devs
+
+* [Narhari Olalde](https://github.com/NarhariOlalde/DevKots/blob/main/CVs/Narhari_Olalde_CV_English.pdf)
  
