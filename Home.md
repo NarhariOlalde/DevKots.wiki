@@ -27,5 +27,6 @@ DevKots is a specialized software consultancy group offering expert services in 
 * [Andres De la Garza](https://github.com/NarhariOlalde/DevKots/blob/main/CVs/Andr%C3%A9sDlgCV.pdf)
 * [Andres Esquivel](https://github.com/NarhariOlalde/DevKots/blob/main/CVs/Adrian%20Esquivel%20CV.pdf)
 * [Alan de Loa](https://github.com/NarhariOlalde/DevKots/blob/main/CVs/AlanDeLoaCV.pdf)
+* [Diego Davila](https://github.com/NarhariOlalde/DevKots/blob/main/CVs/DiegoDavilaCV.pdf)
 
  
